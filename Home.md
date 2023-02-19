@@ -1,20 +1,20 @@
 ![Creator Overlays by fragger57](https://i.imgur.com/FrNsg40.png)
-### I made this mod because I wanted to have a Rule of Thirds overlay in Minecraft. This mod started out as just that, but with the most recent revision from MC Rule Of Thirds to Creator Overlays, I've added a variety of additional overlays such as a Golden Ratio overlay, and a Vertical Video overlay!
-***
-![How To Use](https://i.imgur.com/eN9J9Qi.png)
-### Check out the pages below to learn how to use:
-<br></br>
+<p> I made this mod because I wanted to have a Rule of Thirds overlay in Minecraft. This mod started out as just that, but with the most recent revision from MC Rule Of Thirds to Creator Overlays, I've added a variety of additional overlays such as a Golden Ratio overlay, and a Vertical Video overlay!</p>
+<hr>
+<img src="https://i.imgur.com/eN9J9Qi.png" alt="How to Use">
+<p>Check out the pages below to learn how to use:</p>
+<br>
 <a href="Rule of Thirds">
-![Rule of Thirds](https://i.imgur.com/yRZfx1M.png)
+<img src="https://i.imgur.com/yRZfx1M.png" alt="Rule of Thirds">
 </a>
 <a href="Golden Ratio">
-![Golden Ratio](https://i.imgur.com/XeD0zyg.png)
+<img src="https://i.imgur.com/XeD0zyg.png" alt="Golden Ratio">
 </a>
 <a href="Vertical Video">
-![Vertical Video](https://i.imgur.com/7wiYlIu.png)
+<img src="https://i.imgur.com/7wiYlIu.png" alt="Vertical Video">
 </a>
 <a href="Tracking Points">
-![Tracking Points](https://i.imgur.com/3cF3Ou1.png)
+<img src="https://i.imgur.com/3cF3Ou1.png" alt="Tracking Points">
 </a>
 <hr>
 <img src="https://i.imgur.com/jJdjhCA.png" alt="Additional Info">
