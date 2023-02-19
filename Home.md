@@ -4,8 +4,9 @@
 ![How To Use](https://i.imgur.com/eN9J9Qi.png)
 ### Check out the pages below to learn how to use:
 <br></br>
-
+<a href="Rule of Thirds">
 ![Rule of Thirds](https://i.imgur.com/yRZfx1M.png)
+</a>
 ![Golden Ratio](https://i.imgur.com/XeD0zyg.png)
 ![Vertical Video](https://i.imgur.com/7wiYlIu.png)
 ![Tracking Points](https://i.imgur.com/3cF3Ou1.png)
