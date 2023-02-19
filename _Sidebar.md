@@ -3,7 +3,7 @@
 </a>
 <hr>
 <a href="Rule of Thirds">
-<img src="https://i.imgur.com/7jIRxiY.png" alt="Rule of Thirds>
+<img src="https://i.imgur.com/7jIRxiY.png" alt="Rule of Thirds">
 </a>
 <hr>
 <a href="Golden Ratio">
