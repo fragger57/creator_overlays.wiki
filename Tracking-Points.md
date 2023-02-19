@@ -13,5 +13,5 @@
 ### You are able to change all the key binds as needed, including the modifier key <kbd>RCTRL</kbd>.
 ### And that's pretty much it!
 ***
-![Tracking Points GUI](https://i.imgur.com/hMZSuNB.png)
+![Tracking Points GUI](https://i.imgur.com/KtQULEO.png)
 ![Tracking Points Example](https://i.imgur.com/P6Q69ep.png)
