@@ -10,5 +10,7 @@
 <a href="Golden Ratio">
 ![Golden Ratio](https://i.imgur.com/XeD0zyg.png)
 </a>
+<a href="Vertical Video">
 ![Vertical Video](https://i.imgur.com/7wiYlIu.png)
+</a>
 ![Tracking Points](https://i.imgur.com/3cF3Ou1.png)
