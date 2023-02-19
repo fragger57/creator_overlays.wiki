@@ -1,11 +1,17 @@
+<hr>
 <a href="Home">
-<img src="https://i.imgur.com/Dge9DhL.png" alt="Home">
+<img src="https://i.imgur.com/xnEM4om.png" alt="Home">
 </a>
-<hr>
 <a href="Rule of Thirds">
-<img src="https://i.imgur.com/dP9o8zB.png" alt="Rule of Thirds>
+<img src="https://i.imgur.com/7jIRxiY.png" alt="Rule of Thirds>
+</a>
+<a href="Golden Ratio">
+<img src="https://i.imgur.com/oOKzIKW.png" alt="Golden Ratio">
+</a>
+<a href="Vertical Video">
+<img src="https://i.imgur.com/8LwEBvE.png" alt="Vertical Video">
+</a>
+<a href="Tracking Points">
+<img src="https://i.imgur.com/AXEWPYy.png" alt="Tracking Points">
 </a>
 <hr>
-<a href="Golden Ratio">
-<img src="https://i.imgur.com/zKfIU0q.png" alt="Golden Ratio">
-</a>
