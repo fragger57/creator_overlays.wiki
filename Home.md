@@ -13,4 +13,6 @@
 <a href="Vertical Video">
 ![Vertical Video](https://i.imgur.com/7wiYlIu.png)
 </a>
+<a href="Tracking Points">
 ![Tracking Points](https://i.imgur.com/3cF3Ou1.png)
+</a>
