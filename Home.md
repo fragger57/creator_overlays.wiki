@@ -7,6 +7,8 @@
 <a href="Rule of Thirds">
 ![Rule of Thirds](https://i.imgur.com/yRZfx1M.png)
 </a>
+<a href="Golden Ratio">
 ![Golden Ratio](https://i.imgur.com/XeD0zyg.png)
+</a>
 ![Vertical Video](https://i.imgur.com/7wiYlIu.png)
 ![Tracking Points](https://i.imgur.com/3cF3Ou1.png)
