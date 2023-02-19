@@ -16,3 +16,10 @@
 <a href="Tracking Points">
 ![Tracking Points](https://i.imgur.com/3cF3Ou1.png)
 </a>
+<hr>
+<img src="https://i.imgur.com/jJdjhCA.png" alt="Additional Info">
+<p>When using with <b>Replay Mod</b> there is a weird quirk that prevents you from toggling the overlays on and off, and cycling through colors and rotations. This has to do with the way Replay Mod handles rendering the HUD, but this issue is only present when you have the replay recording paused. <b>To get around this, just toggle the overlays, or cycle colors/rotations while the replay recording is being played</b>.</p>
+<p>This mod requires Fabric API to run.</p>
+<p>The overlays are rendered as a HUD element, and will not show up in <kbd>F1</kbd> or while replay videos are rendering.</p>
+<p>This mod currently only supports Minecraft 1.18+.</p>
+<p>This mod only supports Fabric mod loader, and I have not intentions of adding support for other loaders.</p>
