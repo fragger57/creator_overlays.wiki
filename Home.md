@@ -1,4 +1,4 @@
-![Creator Overlays by fragger57](https://i.imgur.com/FrNsg40.png)
+<img src="https://i.imgur.com/FrNsg40.png" alt="Creator Overlays by Fragger57">
 <p> I made this mod because I wanted to have a Rule of Thirds overlay in Minecraft. This mod started out as just that, but with the most recent revision from MC Rule Of Thirds to Creator Overlays, I've added a variety of additional overlays such as a Golden Ratio overlay, and a Vertical Video overlay!</p>
 <hr>
 <img src="https://i.imgur.com/eN9J9Qi.png" alt="How to Use">
