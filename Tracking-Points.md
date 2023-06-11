@@ -1,5 +1,3 @@
-
-<img src="https://i.imgur.com/NpyUfhv.png" alt="Tracking Points">
 <h3> Version 2.3.1+</h3>
 <p> Tracking Points is the latest overlay in the Creator Overlays arsenal, and it lets you control up to 4 tracking points and move them around the screen as needed!</p>
 <p> You are able to control the overlay using the GUI by pressing <kbd><kbd>RCTRL</kbd> + <kbd>F7</kbd></kbd>.</p>
