@@ -5,16 +5,16 @@
 <p>Check out the pages below to learn how to use:</p>
 <br>
 <a href="Rule of Thirds">
-<h2>Rule Of Thirds</h2>
+<p>Rule Of Thirds</p>
 </a>
 <a href="Golden Ratio">
-<h2>Golden Ratio</h2>
+<p>Golden Ratio</p>
 </a>
 <a href="Vertical Video">
-<h2>Vertical Video</h2>
+<p>Vertical Video</p>
 </a>
 <a href="Tracking Points">
-<h2>Tracking Points</h2>
+<p>Tracking Points</p>
 </a>
 <hr>
 <img src="https://i.imgur.com/Giywv3I.png" alt="Additional Info">
