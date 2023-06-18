@@ -1,7 +1,6 @@
-<img src="https://i.imgur.com/5qUYH17.png" alt="Creator Overlays by Fragger57">
+<img src="https://i.imgur.com/C5jcPvt.png" alt="Creator Overlays by fragger57">
 <p> I made this mod because I wanted to have a Rule of Thirds overlay in Minecraft. This mod started out as just that, but with the most recent revision from MC Rule Of Thirds to Creator Overlays, I've added a variety of additional overlays such as a Golden Ratio overlay, and a Vertical Video overlay!</p>
-<hr>
-<img src="https://i.imgur.com/cuqVPTL.png" alt="How to Use">
+<img src="https://i.imgur.com/FYbJM41.png" alt="How to Use">
 <p>Check out the pages below to learn how to use:</p>
 <br>
 <a href="Rule of Thirds">
@@ -16,8 +15,7 @@
 <a href="Tracking Points">
 <p>Tracking Points</p>
 </a>
-<hr>
-<img src="https://i.imgur.com/Giywv3I.png" alt="Additional Info">
+<img src="https://i.imgur.com/w6m1omh.png" alt="Additional Info">
 <p>When using with <b>Replay Mod</b> there is a weird quirk that prevents you from toggling the overlays on and off, and cycling through colors and rotations. This has to do with the way Replay Mod handles rendering the HUD, but this issue is only present when you have the replay recording paused. <b>To get around this, just toggle the overlays, or cycle colors/rotations while the replay recording is being played</b>.</p>
 <p>This mod requires Fabric API to run.</p>
 <p>The overlays are rendered as a HUD element, and will not show up in <kbd>F1</kbd> or while replay videos are rendering.</p>
