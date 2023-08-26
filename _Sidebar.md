@@ -34,3 +34,4 @@
 <p>Default Color Configuration</p>
 </div>
 </a>
+<hr>
