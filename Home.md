@@ -15,6 +15,9 @@
 <a href="Tracking Points">
 <p>Tracking Points</p>
 </a>
+<a href="Default Color Configuration">
+<p>Configuring The Default Color</p>
+</a>
 <img src="https://i.imgur.com/w6m1omh.png" alt="Additional Info">
 <p>When using with <b>Replay Mod</b> there is a weird quirk that prevents you from toggling the overlays on and off, and cycling through colors and rotations. This has to do with the way Replay Mod handles rendering the HUD, but this issue is only present when you have the replay recording paused. <b>To get around this, just toggle the overlays, or cycle colors/rotations while the replay recording is being played</b>.</p>
 <p>This mod requires Fabric API to run.</p>
