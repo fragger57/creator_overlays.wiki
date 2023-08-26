@@ -1,1 +1,1 @@
-<p><a href="Home">Home</a> | <a href="Rule of Thirds">Rule of Thirds</a> | <a href="Golden Ratio">Golden Ratio</a> | <a href="Vertical Video">Vertical Video</a> | <a href="Tracking Points">Tracking Points</a></p>
+<p><a href="Home">Home</a> | <a href="Rule of Thirds">Rule of Thirds</a> | <a href="Golden Ratio">Golden Ratio</a> | <a href="Vertical Video">Vertical Video</a> | <a href="Tracking Points">Tracking Points</a> | <a href="Default Color Configuration">Default Color Configuration</a></p>
