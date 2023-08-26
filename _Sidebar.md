@@ -29,3 +29,8 @@
 <hr>
 </div>
 </a>
+<a href="Default Color Configuration">
+<div>
+<p>Default Color Configuration</p>
+</div>
+</a>
