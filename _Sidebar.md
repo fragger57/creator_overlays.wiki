@@ -29,6 +29,12 @@
 <hr>
 </div>
 </a>
+<a href="Creating Custom Overlays">
+<div>
+<p>Creating Custom Overlays</p>
+<hr>
+</div>
+</a>
 <a href="Default Color Configuration">
 <div>
 <p>Default Color Configuration</p>
