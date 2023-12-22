@@ -1,6 +1,6 @@
 <h2>Installation</h2>
 <p>To install Creator Overlays, you'll first need to install the <a href="https://fabricmc.net/" target="_blank">Fabric Mod Loader</a></p>
-<p>Once you have the Fabric Mod Loader installed, all you have to do is place the Creator Overlays .jar file in your mod folder, along with the <a href="https://modrinth.com/mod/fabric-api" target="_blank">Fabric API</a> .jar file.
+<p>Once you have the Fabric Mod Loader installed, all you have to do is place the Creator Overlays .jar file in your mods folder, along with the <a href="https://modrinth.com/mod/fabric-api" target="_blank">Fabric API</a> .jar file.
 
 <hr>
 <h2>Tips & Tricks</h2>
