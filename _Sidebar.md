@@ -5,9 +5,9 @@
 <hr>
 </div>
 </a>
-<a href="Rule of Thirds">
+<a href="Gridlines">
 <div>
-<p>Rule Of Thirds</p>
+<p>Gridlines</p>
 <hr>
 </div>
 </a>
