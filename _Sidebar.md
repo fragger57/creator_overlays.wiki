@@ -5,6 +5,12 @@
 <hr>
 </div>
 </a>
+<a href="Getting Started">
+<div>
+<p>Getting Started</p>
+</div>
+</a>
+<hr>
 <a href="Gridlines">
 <div>
 <p>Gridlines</p>
