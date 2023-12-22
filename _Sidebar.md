@@ -1,4 +1,3 @@
-<br>
 <a href="Home">
 <div>
 <p>Home</p>
@@ -6,10 +5,11 @@
 </a>
 <a href="Getting Started">
 <div>
-<p>Getting Started</p>
+<p>Getting Started<p>
 </div>
 </a>
 <hr>
+<h3>Overlays</h3>
 <a href="Gridlines">
 <div>
 <p>Gridlines</p>
@@ -31,6 +31,7 @@
 <hr>
 </div>
 </a>
+<h3>Config Stuffs</h3>
 <a href="Creating Custom Overlays">
 <div>
 <p>Creating Custom Overlays</p>
