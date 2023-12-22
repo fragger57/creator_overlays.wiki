@@ -13,3 +13,5 @@
 <h2>Tips & Tricks</h2>
 <p>When using with Replay Mod, you will need to change the overlays while the Replay Recording is being played. This has to do with the way Replay Mod handles rendering HUD elements, which prevents the overlays from being updated while the recording is paused.</p>
 <p>You can control most things using Keybinds, however somethings will require you to use the GUI to control them.</p>
+<p>All Keybinds can be changed in the Minecraft Keybind settings menu.</p>
+<p>You are able to change the default color that Overlays will display with using the Creator Overlays config file. Instructions can be found <a href="Changing Default Color">here</a>.</p>
