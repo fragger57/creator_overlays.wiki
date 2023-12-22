@@ -1,3 +1,8 @@
 <h2>Installation</h2>
 <p>To install Creator Overlays, you'll first need to install the <a href="https://fabricmc.net/" target="_blank">Fabric Mod Loader</a></p>
 <p>Once you have the Fabric Mod Loader installed, all you have to do is place the Creator Overlays .jar file in your mod loader, along with the <a href="https://modrinth.com/mod/fabric-api" target="_blank">Fabric API</a> .jar file.
+
+<hr>
+<h2>Tips & Tricks</h2>
+<p>When using with Replay Mod, you will need to change the overlays while the Replay Recording is being played. This has to do with the way Replay Mod handles rendering HUD elements, which prevents the overlays from being updated while the recording is paused.</p>
+<p>You can control most things using Keybinds, however somethings will require you to use the GUI to control them.</p>
