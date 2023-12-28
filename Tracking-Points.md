@@ -2,6 +2,7 @@
 <p>The Tracking Points overlay is useful for keeping track of where things show up on screen. If you are using Creator Overlays Version 2.3.1-2.4.3, you can find instructions on how to use that version of Tracking Points at the bottom.</p>
 
 <p>To add a Tracking Point to the overlay, just click the + button in the GUI:</p>
+<p>Once added, you can move only the selected tracking point using the <kbd>Arrow Keys</kbd> default keybind to move the selected tracking point 5 pixles at a time, or <kbd><kbd>Arrow Keys</kbd> + <kbd>RCTRL</kbd></kbd> to move the selected tracking point one pixel at a time.</p>
 <img src="https://i.imgur.com/YDu4se0.jpg">
 
 <hr>
