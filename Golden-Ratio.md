@@ -11,3 +11,6 @@
 <hr>
 <p> To rotate the overlay, just press <kbd>[</kbd> or <kbd>]</kbd> default keybind, or just click the rotation buttons in the GUI:</p>
 <img src="https://i.imgur.com/62lkdUP.jpg">
+
+<hr>
+<a href="Vertical Video"><p><b>Next Overlay ></b></p></a>
