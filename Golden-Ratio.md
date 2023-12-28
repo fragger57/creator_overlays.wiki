@@ -1,6 +1,13 @@
 <h3> Version 2.2.0+ </h3>
-<p> The Golden Ratio Overlay is a little more complex than the Rule of Thirds overlay, but it's still pretty simple to use!</p>
-<p> To toggle the overlay on and off, just press <kbd>F10</kbd>.</p>
-<p> To cycle through the overlay colors(black, white, red), just press <kbd>F4</kbd>.</p>
-<p> To cycle through the overlay rotations, just press <kbd>[</kbd> or <kbd>]</kbd>.</p>
+<p> The Golden Ratio Overlay may not be as useful for most as the <a href="Gridlines">Gridlines Overlay</a>, but it is still a very useful tool for getting good composition!</p>
+
+<p> To toggle the overlay on and off, just press <kbd>F10</kbd> default keybind, or click the visibility toggle in the GUI:</p>
+<img src="https://i.imgur.com/O1NuSmc.jpg">
+
 <hr>
+<p> To change the color, just press <kbd>F4</kbd> default keybind, or click the color button in the GUI:</p>
+<img src="https://i.imgur.com/mYavcL7.jpg">
+
+<hr>
+<p> To rotate the overlay, just press <kbd>[</kbd> or <kbd>]</kbd> default keybind, or just click the rotation buttons in the GUI:</p>
+<img src="https://i.imgur.com/62lkdUP.jpg">
