@@ -8,3 +8,6 @@
 <hr>
 <p>To Switch between the Thirds and Quarters Gridlines, just press <kbd>[</kbd> or <kbd>]</kbd> default keybind, or click the Thirds/Quarters button in the GUI:</p>
 <img src="https://i.imgur.com/7jq5DyZ.jpg">
+
+<hr>
+<a href="Golden Ratio"><p><b>Next Overlay ></b></p></a>
