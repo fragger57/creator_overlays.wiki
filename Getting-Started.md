@@ -8,6 +8,7 @@
 <p><b><a href="Gridlines">Gridlines</a></b></p>
 <p><b><a href="Golden Ratio">Golden Ratio</a></b></p>
 <p><b><a href="Vertical Video">Vertical Video</a></b></p>
+<p><b><a href="Facecam">Facecam</a></b></p>
 <p><b><a href="Tracking Points">Tracking Points</a></b></p>
 
 <h2>Tips & Tricks</h2>
