@@ -25,6 +25,11 @@
 <p>Vertical Video</p>
 </div>
 </a>
+<a href="Facecam">
+<div>
+<p>Facecam</p>
+</div>
+</a>
 <a href="Tracking Points">
 <div>
 <p>Tracking Points</p>
