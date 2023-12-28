@@ -11,3 +11,6 @@
 <hr>
 <p>To switch the side from Left to Right, just press <kbd>[</kbd> or <kbd>]</kbd> default keybind, or just click the Left/Right button in the GUI:</p>
 <img src="https://i.imgur.com/2bqiqSA.jpg">
+
+<hr>
+<a href="Tracking Points"><p><b>Next Overlay ></b></p></a>
