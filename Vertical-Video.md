@@ -18,5 +18,7 @@
 <p> To rotate the Golden Ratio overlay inside the Vertical Video overlay, just press <kbd>[</kbd> or <kbd>]</kbd> default keybind.</p>
 
 <hr>
+<a href="Facecam"><p><b>Next Overlay ></b</p></a>
+
 <p> If the Rule of Thirds gridlines or Golden Ratio overlay are on when toggling the Vertical Video on, the respective overlay will be displayed inside the Vertical Video overlay.</p>
 <p> If the Rule of Thirds gridlines or Golden Ratio overlay are displayed within the Vertical Video overlay when toggling Vertical Video off, the respective overlay will be displayed in its normal view.</p>
