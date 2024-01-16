@@ -32,10 +32,12 @@
 <img src="https://i.imgur.com/b9WcJan.png">
 
 <hr>
+<h2>Overlay Creation</h2>
 <p>Once you are loaded into the editor, you can create your custom overlay the way you want!</p>
 <img src="https://i.imgur.com/KyChPzk.png">
 
 <hr>
+<h2>Overlay Exporting</h2>
 <p>Once you have your overlay done, go to File > Export > Export As</p>
 <img src="https://i.imgur.com/LUzqZ3z.png">
 
