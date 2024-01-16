@@ -66,7 +66,7 @@
 <hr>
 <h2>Adding the overlays to Minecraft!</h2>
 <p>Once you have your template pack the way you want it, all you have to do is place the finished resource pack in your resourcepacks folder.</p>
-<p>Then when you open Minecraft with the Creator Overlays mod installed, just enable the resource pack in your resource pack settings.</p>
+<p>Then when you open Minecraft with the <a href="https://modrinth.com/mod/creatoroverlays">Creator Overlays</a> mod installed, just enable the resource pack in your resource pack settings.</p>
 <img src="https://i.imgur.com/wWYKgLz.png">
 
 <hr>
