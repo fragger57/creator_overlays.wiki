@@ -72,8 +72,8 @@
 <hr>
 <p> With the resource pack enabled, you will be able to preview the overlay in the preview window of the Creator Overlays GUI.</p>
 <img src="https://i.imgur.com/tjm2FPk.png">
-<p>Then when you toggle the overly on, it will display in-game!</p>
+<p>Then when you toggle the overlay on, it will display in-game!</p>
 <img src="https://i.imgur.com/rESFS1Z.png">
 
 <hr>
-<p>Thant's it! A super simple and easy way to get custom overlays in Minecraft!</p>
+<p>That's it! A super simple and easy way to get custom overlays in Minecraft!</p>
