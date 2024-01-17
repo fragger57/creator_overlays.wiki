@@ -1,8 +1,17 @@
-<h2>Setting Up For Overlay Creation</h2>
+<h2>Important Info</h2>
 <p>For the sake of these instructions, I will be using Photoshop to create the custom overlays, as I'm assuming that's what most of you are using, however if you do not have Photoshop, and you do not want to pay for it, any photo editor that supports Transparent PNG files, like GIMP, will work just fine!</p>
 <p>Additionally most overlays will display full screen no matter the resolution used, however for the best overall experience it is recommended that you use the same resolution as your monitor.</p>
 
+<br>
+<h3>Contents</h3>
+<p><b><a href="#setting-up-for-overlay-creation">Setting Up For Overlay Creation</a></b></p>
+<p><b><a href="#overlay-creation">Overlay Creation</a></b></p>
+<p><b><a href="#overlay-exporting">Overlay Exporting</a></b></p>
+<p><b><a href="#adding-the-overlays-to-minecraft">Adding The Overlays To Minecraft!</a></b></p>
+<br>
+
 <hr>
+<h2>Setting Up For Overlay Creation</h2>
 <p>First you will need to download the Creator Overlays template resource pack which can be found <a href="https://modrinth.com/resourcepack/creatoroverlays-template">here</a>.</p> 
 <p>Ensure you are downloading the right pack for the version of Creator Overlays you are using:</p>
 <ul>
@@ -64,7 +73,7 @@
 <p>Repeat this process for all the overlays you wish to replace.</p>
 
 <hr>
-<h2>Adding the overlays to Minecraft!</h2>
+<h2>Adding The Overlays To Minecraft!</h2>
 <p>Once you have your template pack the way you want it, all you have to do is place the finished resource pack in your resourcepacks folder.</p>
 <p>Then when you open Minecraft with the <a href="https://modrinth.com/mod/creatoroverlays">Creator Overlays</a> mod installed, just enable the resource pack in your resource pack settings.</p>
 <img src="https://i.imgur.com/wWYKgLz.png">
@@ -76,4 +85,5 @@
 <img src="https://i.imgur.com/rESFS1Z.png">
 
 <hr>
+<p><a href="#important-info">Back To Top ^</a></p>
 <p>That's it! A super simple and easy way to get custom overlays in Minecraft!</p>
