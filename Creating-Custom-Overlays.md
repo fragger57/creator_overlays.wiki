@@ -1,5 +1,5 @@
 <h2>Important Info</h2>
-<p>For the sake of these instructions, I will be using Photoshop to create the custom overlays, as I'm assuming that's what most of you are using, however if you do not have Photoshop, and you do not want to pay for it, any photo editor that supports Transparent PNG files, like GIMP, will work just fine!</p>
+<p>For the sake of these instructions, I will be using Photoshop to create the custom overlays, as I'm assuming that's what most of you are using, however if you do not have Photoshop, and you do not want to pay for it, any photo editor that supports Transparent PNG files, like <a href="https://www.gimp.org/">GIMP</a>, will work just fine!</p>
 <p>Additionally most overlays will display full screen no matter the resolution used, however for the best overall experience it is recommended that you use the same resolution as your monitor.</p>
 
 <br>
