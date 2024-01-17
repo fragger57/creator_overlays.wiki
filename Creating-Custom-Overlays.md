@@ -55,7 +55,7 @@
 <p>Before exporting, ensure your export settings are as follows:</p>
 <ol>
 <li>Format is set to PNG, and most importantly, <b>TRANSPARENCY IS CHECKED!</b>
-<li>Image Size is 100%, so whatever you set the canvas size to when creating the canvas.
+<li>Image Size is 100%
 </ol>
 <br>
 <img src="https://i.imgur.com/bLe2jkf.png">
