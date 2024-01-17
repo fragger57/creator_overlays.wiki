@@ -65,7 +65,7 @@
 <p>Once you've found the extracted template pack, navigate to the overlay texture you'd like to replace, select it, then click Save</p>
 <img src="https://i.imgur.com/cYzuGRI.png">
 <br>
-<p>After clicking save, you will be greeted with a dialogue box asking if you want to replace the exiting file, click Yes.</p>
+<p>After clicking save, you will be greeted with a dialogue box asking if you want to replace the existing file, click Yes.</p>
 <p>If you were not greeted with this dialogue box, then you did not properly select the overlay you wanted to replace.</p>
 <img src="https://i.imgur.com/NvUaxxP.png">
 
