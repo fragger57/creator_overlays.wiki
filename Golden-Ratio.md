@@ -1,5 +1,5 @@
 <h3> Version 2.2.0-3.0.0 </h3>
-<p> The Golden Ratio Overlay was removed in version 3.1.0, as it added too much complexity to one of the less useful overlays. It may come back in the future, but for now it is no longer available in the mod.</p>
+<p> The Golden Ratio Overlay was removed in version 3.1.0, as it added too much complexity for one of the less useful overlays. It may come back in the future, but for now it is no longer available in the mod.</p>
  
 <p> The Golden Ratio Overlay may not be as useful for most as the <a href="Gridlines">Gridlines Overlay</a>, but it is still a very useful tool for getting good composition!</p>
 
